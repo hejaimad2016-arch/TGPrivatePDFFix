@@ -1,0 +1,9 @@
+Package: com.private.tgpdffix
+Name: TGPrivatePDFFix
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Adds an Open In export menu for PDF documents displayed by Telegram.
+Maintainer: YourName
+Author: YourName
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
